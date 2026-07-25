@@ -1,0 +1,53 @@
+.settings-page {
+    padding: 30px;
+    display: grid;
+    gap: 25px;
+}
+
+.settings-card {
+
+    background: var(--surface);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: var(--shadow-md);
+}
+
+.settings-card h2 {
+
+    margin-bottom: 20px;
+}
+
+.theme-options {
+
+    display: flex;
+    gap: 15px;
+}
+
+.theme-options button {
+
+    padding: 12px 25px;
+}
+
+.theme-options .active {
+
+    background: var(--primary);
+    color: var(--surface);
+}
+
+.settings-card ul {
+
+    margin: 20px 0;
+    padding-left: 20px;
+}
+
+.settings-card li {
+
+    margin-bottom: 10px;
+}
+
+.settings-card label {
+
+    display: flex;
+    gap: 10px;
+    margin: 12px 0;
+}

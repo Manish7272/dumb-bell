@@ -11,6 +11,7 @@ function RefreshHandler({ setIsAuthenticated }) {
             if (location.pathname === "/" ||
                 location.pathname === "/login" ||
                 location.pathname === "/signup"
+                // || location.pathname === "/dashboard"
             ) {
                 navigate("/home", { replace: false });
             }
