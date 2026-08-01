@@ -1,0 +1,7 @@
+# Ignore a specific file
+config.env
+
+# Ignore an entire folder (always end with a slash)
+node_modules/
+dist/
+.venv/

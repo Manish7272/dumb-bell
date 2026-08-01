@@ -3,13 +3,15 @@
     height: 100vh;
     background: #111827;
     color: var(--white);
+
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+
     position: sticky;
     top: 0;
     left: 0;
-    box-shadow: 4px 0 20px rgba(0, 0, 0, .15);
+
+    box-shadow: 4px 0 20px rgba(0,0,0,.15);
 }
 
 /* Logo */
@@ -37,6 +39,9 @@
     color: #9ca3af;
 }
 
+span{
+    margin-top:0;
+}
 /* Navigation */
 
 .nav {
@@ -71,20 +76,28 @@
     box-shadow: 0 8px 20px rgba(255, 122, 0, .3);
 }
 
-.logoutButton {
-    margin: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    border: none;
-    padding: 14px;
-    border-radius: 12px;
-    background: #ef4444;
-    color: var(--text-primary);
-    cursor: pointer;
-    font-size: 16px;
-    transition: .3s;
+.logoutButton{
+
+    width:calc(100% - 40px);
+
+    margin:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:10px;
+
+    border:none;
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    cursor:pointer;
 }
 
 .logoutButton:hover {

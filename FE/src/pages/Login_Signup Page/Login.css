@@ -118,7 +118,7 @@ button:hover {
 
 span {
     text-align: center;
-    margin-top: 15px;
+    /* margin-top: 15px; */
     color: var(--text-secondary);
     font-size: 15px;
 }
