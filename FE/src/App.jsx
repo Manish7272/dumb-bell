@@ -14,6 +14,9 @@ import User_profile from "./pages/User Profile/User_profile.jsx";
 import Analytics_Dashboard from './pages/Analytics Page/Analytics_Dashboard.jsx'
 import Settings from './pages/Settings Page/Settings.jsx'
 import Join_Workout from './pages/Join_workout/join_workout.jsx'
+import PushupCounter from "./pages/AI Workout/exercises/PushupCounter";
+
+
 
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false)
@@ -42,6 +45,9 @@ function App() {
         <Route path='/settings' element={<PrivateRoute element={<Settings />} />} />
 
 
+
+        {/* Pushup Counter Route */}
+        <Route path="/pushup_counter" element={<PrivateRoute element={<PushupCounter />} />} />
 
       </Routes>
     </div>
