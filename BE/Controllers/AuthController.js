@@ -35,7 +35,9 @@ const login = async(req, resp)=>{
         if (!isPassEqual) {
             return resp.status(403).json({message:errorMsg, success:false})
         }         
-
+        
+        console.log("JWT_SECRET:", process.env.JWT_SECRET);
+        
         const jwtToken = jwt.sign(
             {email: user.email, _id:user._id },
         process.env.JWT_SECRET,

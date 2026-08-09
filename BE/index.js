@@ -7,6 +7,8 @@ const ProductRouter = require("./Routes/ProductRouter")
 
 
 require("dotenv").config(); 
+console.log("ENV TEST:", process.env.MONGO_Connection);
+
 require("./Models/db");
 const  PORT = process.env.PORT || 8080;
 

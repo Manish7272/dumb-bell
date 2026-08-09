@@ -1,0 +1,149 @@
+/* ===========================
+   Login Page
+=========================== */
+
+.login_page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ===========================
+   Login Card
+=========================== */
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: var(--background);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: var(--shadow-md);
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.container h1 {
+    text-align: center;
+    color: var(--secondary);
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.container p {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+}
+
+/* ===========================
+   Form
+=========================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+input {
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    outline: none;
+    font-size: 15px;
+    transition: var(--transition);
+    background: var(--surface);
+}
+
+input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.15);
+}
+
+input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* ===========================
+   Button
+=========================== */
+
+button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: var(--radius);
+    background: linear-gradient(135deg,
+            var(--primary),
+            var(--primary-dark));
+    color: var(--text-light);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ===========================
+   Signup Link
+=========================== */
+
+span {
+    text-align: center;
+    /* margin-top: 15px; */
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+span a {
+    color: var(--primary);
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+span a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+}

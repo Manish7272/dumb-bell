@@ -1,0 +1,29 @@
+# Ignore an entire folder (always end with a slash)
+node_modules/
+dist/
+.venv/
+
+
+
+# =========================
+# Python
+# =========================
+backend_py/venv/
+backend_py/__pycache__/
+backend_py/*.pyc
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log

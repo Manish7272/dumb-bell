@@ -1,0 +1,127 @@
+.userProfile{
+    display:flex;
+    min-height:100vh;
+    background:#f4f7fb;
+}
+
+.mainContent{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px;
+    overflow:auto;
+}
+
+.formCard{
+    width:100%;
+    max-width:650px;
+    background:#fff;
+    border-radius:16px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.cardHeader{
+    margin-bottom:30px;
+}
+
+.cardHeader h2{
+    font-size:28px;
+    color:#222;
+    margin-bottom:8px;
+}
+
+.cardHeader p{
+    color:#777;
+    font-size:15px;
+}
+
+.inputGroup{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.inputGroup label{
+    font-weight:600;
+    margin-bottom:8px;
+    color:#444;
+}
+
+.inputGroup input,
+.inputGroup select{
+    padding:13px 15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus{
+    border-color:#4f46e5;
+    box-shadow:0 0 0 3px rgba(79,70,229,.15);
+}
+
+.checkboxGroup{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:25px 0;
+}
+
+.checkboxGroup input{
+    width:18px;
+    height:18px;
+}
+
+.submitBtn{
+    width:100%;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submitBtn:hover{
+    background:#4338ca;
+}
+
+.resultCard{
+    margin-top:25px;
+    background:#eef4ff;
+    border-left:5px solid #4f46e5;
+    padding:20px;
+    border-radius:10px;
+}
+
+.resultCard h4{
+    margin:0;
+    color:#444;
+    margin-bottom:10px;
+}
+
+.resultCard span{
+    color:#4f46e5;
+    font-size:22px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+    .mainContent{
+        padding:20px;
+    }
+
+    .formCard{
+        padding:25px;
+    }
+
+}
